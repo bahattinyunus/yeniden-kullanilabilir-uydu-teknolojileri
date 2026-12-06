@@ -138,3 +138,7 @@ Portal kapsamında sunulan teorik altyapılar ve mühendislik gereksinimleri şu
 ## 📜 Lisans
 
 Bu proje **MIT Lisansı** altında korunmaktadır. Ticari ve akademik amaçlarla serbestçe kullanılabilir, değiştirilebilir ve dağıtılabilir. Detaylar için [LICENSE](./LICENSE) dosyasına bakınız.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
